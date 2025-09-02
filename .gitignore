@@ -1,0 +1,41 @@
+## Archivos de compilación y binarios
+bin/
+obj/
+
+## Archivos de usuario de Visual Studio
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Archivos de configuración local
+.vs/
+*.vscode/
+
+## Archivos de paquetes NuGet
+*.nupkg
+*.snupkg
+packages/
+*.nuspec
+
+## Archivos de log y temporales
+*.log
+*.tmp
+
+## Archivos de configuración de Rider
+.idea/
+
+## Archivos de configuración de dotnet CLI
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+## Archivos de test y cobertura
+TestResults/
+*.coverage
+*.coveragexml
+## Archivos de publicación
+publish/
+
+##
+.env
